@@ -28,7 +28,7 @@ jobs:
           cmdline-version: "12266719"
           packages: "platform-tools platforms;android-34 build-tools;34.0.0"
 
-      - name:       - name: Download Godot & Export Templates
+      - name: Download Godot & Export Templates
         run: |
           mkdir -p /tmp/godot /tmp/tpl "/home/runner/.local/share/godot/export_templates/4.8.stable"
           curl -fSL "https://github.com/godotengine/godot/releases/download/${GODOT_VERSION}/Godot_v${GODOT_VERSION}_linux.x86_64.zip" -o /tmp/godot.zip
