@@ -1,0 +1,2234 @@
+{
+ "teams": [
+  {
+   "id": 0,
+   "city": "서울",
+   "nickname": "용기병",
+   "color": "#2456b3",
+   "concept": "삼국지",
+   "players": [
+    {
+     "name": "여포",
+     "position": "투수",
+     "role": "선발1",
+     "velocity": 90,
+     "control": 94,
+     "stamina": 86
+    },
+    {
+     "name": "조운",
+     "position": "투수",
+     "role": "선발2",
+     "velocity": 74,
+     "control": 81,
+     "stamina": 88
+    },
+    {
+     "name": "주유",
+     "position": "투수",
+     "role": "선발3",
+     "velocity": 72,
+     "control": 67,
+     "stamina": 83
+    },
+    {
+     "name": "손권",
+     "position": "투수",
+     "role": "선발4",
+     "velocity": 68,
+     "control": 74,
+     "stamina": 68
+    },
+    {
+     "name": "전위",
+     "position": "투수",
+     "role": "선발5",
+     "velocity": 64,
+     "control": 62,
+     "stamina": 72
+    },
+    {
+     "name": "장료",
+     "position": "투수",
+     "role": "구원1",
+     "velocity": 85,
+     "control": 74,
+     "stamina": 75
+    },
+    {
+     "name": "하후돈",
+     "position": "투수",
+     "role": "구원2",
+     "velocity": 73,
+     "control": 75,
+     "stamina": 71
+    },
+    {
+     "name": "태사자",
+     "position": "투수",
+     "role": "구원3",
+     "velocity": 65,
+     "control": 68,
+     "stamina": 74
+    },
+    {
+     "name": "허저",
+     "position": "투수",
+     "role": "구원4",
+     "velocity": 72,
+     "control": 65,
+     "stamina": 61
+    },
+    {
+     "name": "강유",
+     "position": "투수",
+     "role": "구원5",
+     "velocity": 64,
+     "control": 66,
+     "stamina": 59
+    },
+    {
+     "name": "제갈량",
+     "position": "투수",
+     "role": "마무리",
+     "velocity": 90,
+     "control": 73,
+     "stamina": 83
+    },
+    {
+     "name": "감녕",
+     "position": "포수",
+     "role": "주전",
+     "contact": 71,
+     "power": 59,
+     "speed": 68,
+     "defense": 66
+    },
+    {
+     "name": "관우",
+     "position": "1루수",
+     "role": "주전",
+     "contact": 80,
+     "power": 88,
+     "speed": 84,
+     "defense": 84
+    },
+    {
+     "name": "황충",
+     "position": "2루수",
+     "role": "주전",
+     "contact": 72,
+     "power": 73,
+     "speed": 64,
+     "defense": 59
+    },
+    {
+     "name": "손책",
+     "position": "3루수",
+     "role": "주전",
+     "contact": 74,
+     "power": 75,
+     "speed": 70,
+     "defense": 73
+    },
+    {
+     "name": "유비",
+     "position": "유격수",
+     "role": "주전",
+     "contact": 76,
+     "power": 89,
+     "speed": 76,
+     "defense": 79
+    },
+    {
+     "name": "사마의",
+     "position": "좌익수",
+     "role": "주전",
+     "contact": 69,
+     "power": 70,
+     "speed": 69,
+     "defense": 76
+    },
+    {
+     "name": "조조",
+     "position": "중견수",
+     "role": "주전",
+     "contact": 92,
+     "power": 82,
+     "speed": 93,
+     "defense": 97
+    },
+    {
+     "name": "장비",
+     "position": "우익수",
+     "role": "주전",
+     "contact": 82,
+     "power": 78,
+     "speed": 72,
+     "defense": 72
+    },
+    {
+     "name": "마초",
+     "position": "지명타자",
+     "role": "주전",
+     "contact": 66,
+     "power": 68,
+     "speed": 74,
+     "defense": 68
+    },
+    {
+     "name": "육손",
+     "position": "포수",
+     "role": "후보",
+     "contact": 73,
+     "power": 55,
+     "speed": 69,
+     "defense": 63
+    },
+    {
+     "name": "여몽",
+     "position": "내야수",
+     "role": "후보",
+     "contact": 71,
+     "power": 62,
+     "speed": 58,
+     "defense": 61
+    },
+    {
+     "name": "원소",
+     "position": "내야수",
+     "role": "후보",
+     "contact": 70,
+     "power": 56,
+     "speed": 66,
+     "defense": 52
+    },
+    {
+     "name": "동탁",
+     "position": "외야수",
+     "role": "후보",
+     "contact": 58,
+     "power": 70,
+     "speed": 56,
+     "defense": 56
+    },
+    {
+     "name": "초선",
+     "position": "외야수",
+     "role": "후보",
+     "contact": 52,
+     "power": 60,
+     "speed": 61,
+     "defense": 59
+    }
+   ]
+  },
+  {
+   "id": 1,
+   "city": "인천",
+   "nickname": "번개",
+   "color": "#b8860b",
+   "concept": "올림푸스 신화",
+   "players": [
+    {
+     "name": "헤라클레스",
+     "position": "투수",
+     "role": "선발1",
+     "velocity": 93,
+     "control": 91,
+     "stamina": 86
+    },
+    {
+     "name": "아킬레우스",
+     "position": "투수",
+     "role": "선발2",
+     "velocity": 87,
+     "control": 79,
+     "stamina": 77
+    },
+    {
+     "name": "아르테미스",
+     "position": "투수",
+     "role": "선발3",
+     "velocity": 79,
+     "control": 67,
+     "stamina": 76
+    },
+    {
+     "name": "오디세우스",
+     "position": "투수",
+     "role": "선발4",
+     "velocity": 75,
+     "control": 75,
+     "stamina": 60
+    },
+    {
+     "name": "아프로디테",
+     "position": "투수",
+     "role": "선발5",
+     "velocity": 64,
+     "control": 71,
+     "stamina": 63
+    },
+    {
+     "name": "페르세우스",
+     "position": "투수",
+     "role": "구원1",
+     "velocity": 71,
+     "control": 82,
+     "stamina": 81
+    },
+    {
+     "name": "아탈란테",
+     "position": "투수",
+     "role": "구원2",
+     "velocity": 77,
+     "control": 68,
+     "stamina": 74
+    },
+    {
+     "name": "데메테르",
+     "position": "투수",
+     "role": "구원3",
+     "velocity": 75,
+     "control": 67,
+     "stamina": 65
+    },
+    {
+     "name": "이아손",
+     "position": "투수",
+     "role": "구원4",
+     "velocity": 64,
+     "control": 75,
+     "stamina": 59
+    },
+    {
+     "name": "에로스",
+     "position": "투수",
+     "role": "구원5",
+     "velocity": 59,
+     "control": 60,
+     "stamina": 70
+    },
+    {
+     "name": "아폴론",
+     "position": "투수",
+     "role": "마무리",
+     "velocity": 76,
+     "control": 78,
+     "stamina": 92
+    },
+    {
+     "name": "헤라",
+     "position": "포수",
+     "role": "주전",
+     "contact": 63,
+     "power": 74,
+     "speed": 65,
+     "defense": 62
+    },
+    {
+     "name": "포세이돈",
+     "position": "1루수",
+     "role": "주전",
+     "contact": 77,
+     "power": 94,
+     "speed": 83,
+     "defense": 82
+    },
+    {
+     "name": "헤파이스토스",
+     "position": "2루수",
+     "role": "주전",
+     "contact": 62,
+     "power": 65,
+     "speed": 64,
+     "defense": 77
+    },
+    {
+     "name": "하데스",
+     "position": "3루수",
+     "role": "주전",
+     "contact": 74,
+     "power": 81,
+     "speed": 67,
+     "defense": 70
+    },
+    {
+     "name": "아테나",
+     "position": "유격수",
+     "role": "주전",
+     "contact": 83,
+     "power": 85,
+     "speed": 76,
+     "defense": 76
+    },
+    {
+     "name": "헤르메스",
+     "position": "좌익수",
+     "role": "주전",
+     "contact": 67,
+     "power": 76,
+     "speed": 69,
+     "defense": 72
+    },
+    {
+     "name": "제우스",
+     "position": "중견수",
+     "role": "주전",
+     "contact": 95,
+     "power": 94,
+     "speed": 84,
+     "defense": 91
+    },
+    {
+     "name": "아레스",
+     "position": "우익수",
+     "role": "주전",
+     "contact": 76,
+     "power": 82,
+     "speed": 78,
+     "defense": 68
+    },
+    {
+     "name": "테세우스",
+     "position": "지명타자",
+     "role": "주전",
+     "contact": 63,
+     "power": 71,
+     "speed": 72,
+     "defense": 70
+    },
+    {
+     "name": "디오니소스",
+     "position": "포수",
+     "role": "후보",
+     "contact": 68,
+     "power": 55,
+     "speed": 68,
+     "defense": 69
+    },
+    {
+     "name": "니케",
+     "position": "내야수",
+     "role": "후보",
+     "contact": 66,
+     "power": 63,
+     "speed": 58,
+     "defense": 65
+    },
+    {
+     "name": "프로메테우스",
+     "position": "내야수",
+     "role": "후보",
+     "contact": 62,
+     "power": 59,
+     "speed": 57,
+     "defense": 66
+    },
+    {
+     "name": "헤스티아",
+     "position": "외야수",
+     "role": "후보",
+     "contact": 65,
+     "power": 55,
+     "speed": 53,
+     "defense": 67
+    },
+    {
+     "name": "판",
+     "position": "외야수",
+     "role": "후보",
+     "contact": 54,
+     "power": 64,
+     "speed": 64,
+     "defense": 50
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "city": "강릉",
+   "nickname": "태양",
+   "color": "#d4a017",
+   "concept": "이집트 신화",
+   "players": [
+    {
+     "name": "호루스",
+     "position": "투수",
+     "role": "선발1",
+     "velocity": 85,
+     "control": 92,
+     "stamina": 93
+    },
+    {
+     "name": "세트",
+     "position": "투수",
+     "role": "선발2",
+     "velocity": 73,
+     "control": 85,
+     "stamina": 85
+    },
+    {
+     "name": "몬투",
+     "position": "투수",
+     "role": "선발3",
+     "velocity": 69,
+     "control": 70,
+     "stamina": 83
+    },
+    {
+     "name": "하토르",
+     "position": "투수",
+     "role": "선발4",
+     "velocity": 68,
+     "control": 72,
+     "stamina": 70
+    },
+    {
+     "name": "슈",
+     "position": "투수",
+     "role": "선발5",
+     "velocity": 66,
+     "control": 67,
+     "stamina": 65
+    },
+    {
+     "name": "소베크",
+     "position": "투수",
+     "role": "구원1",
+     "velocity": 82,
+     "control": 74,
+     "stamina": 78
+    },
+    {
+     "name": "누트",
+     "position": "투수",
+     "role": "구원2",
+     "velocity": 77,
+     "control": 76,
+     "stamina": 66
+    },
+    {
+     "name": "테프누트",
+     "position": "투수",
+     "role": "구원3",
+     "velocity": 69,
+     "control": 65,
+     "stamina": 73
+    },
+    {
+     "name": "마아트",
+     "position": "투수",
+     "role": "구원4",
+     "velocity": 60,
+     "control": 62,
+     "stamina": 76
+    },
+    {
+     "name": "콘수",
+     "position": "투수",
+     "role": "구원5",
+     "velocity": 63,
+     "control": 64,
+     "stamina": 62
+    },
+    {
+     "name": "이시스",
+     "position": "투수",
+     "role": "마무리",
+     "velocity": 81,
+     "control": 91,
+     "stamina": 74
+    },
+    {
+     "name": "게브",
+     "position": "포수",
+     "role": "주전",
+     "contact": 66,
+     "power": 74,
+     "speed": 56,
+     "defense": 68
+    },
+    {
+     "name": "아누비스",
+     "position": "1루수",
+     "role": "주전",
+     "contact": 80,
+     "power": 83,
+     "speed": 87,
+     "defense": 86
+    },
+    {
+     "name": "프타",
+     "position": "2루수",
+     "role": "주전",
+     "contact": 75,
+     "power": 70,
+     "speed": 62,
+     "defense": 61
+    },
+    {
+     "name": "토트",
+     "position": "3루수",
+     "role": "주전",
+     "contact": 68,
+     "power": 77,
+     "speed": 75,
+     "defense": 72
+    },
+    {
+     "name": "오시리스",
+     "position": "유격수",
+     "role": "주전",
+     "contact": 75,
+     "power": 85,
+     "speed": 71,
+     "defense": 89
+    },
+    {
+     "name": "아문",
+     "position": "좌익수",
+     "role": "주전",
+     "contact": 73,
+     "power": 71,
+     "speed": 73,
+     "defense": 67
+    },
+    {
+     "name": "라",
+     "position": "중견수",
+     "role": "주전",
+     "contact": 91,
+     "power": 97,
+     "speed": 95,
+     "defense": 81
+    },
+    {
+     "name": "세크메트",
+     "position": "우익수",
+     "role": "주전",
+     "contact": 84,
+     "power": 74,
+     "speed": 77,
+     "defense": 69
+    },
+    {
+     "name": "바스테트",
+     "position": "지명타자",
+     "role": "주전",
+     "contact": 69,
+     "power": 64,
+     "speed": 65,
+     "defense": 78
+    },
+    {
+     "name": "네프티스",
+     "position": "포수",
+     "role": "후보",
+     "contact": 63,
+     "power": 67,
+     "speed": 67,
+     "defense": 63
+    },
+    {
+     "name": "크눔",
+     "position": "내야수",
+     "role": "후보",
+     "contact": 71,
+     "power": 56,
+     "speed": 56,
+     "defense": 69
+    },
+    {
+     "name": "아텐",
+     "position": "내야수",
+     "role": "후보",
+     "contact": 61,
+     "power": 63,
+     "speed": 57,
+     "defense": 63
+    },
+    {
+     "name": "케프리",
+     "position": "외야수",
+     "role": "후보",
+     "contact": 56,
+     "power": 57,
+     "speed": 65,
+     "defense": 62
+    },
+    {
+     "name": "세샤트",
+     "position": "외야수",
+     "role": "후보",
+     "contact": 61,
+     "power": 58,
+     "speed": 52,
+     "defense": 61
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "city": "분당",
+   "nickname": "풍운",
+   "color": "#7b1f3a",
+   "concept": "일본 전국시대",
+   "players": [
+    {
+     "name": "다케다 신겐",
+     "position": "투수",
+     "role": "선발1",
+     "velocity": 98,
+     "control": 80,
+     "stamina": 92
+    },
+    {
+     "name": "도쿠가와 이에야스",
+     "position": "투수",
+     "role": "선발2",
+     "velocity": 73,
+     "control": 86,
+     "stamina": 84
+    },
+    {
+     "name": "모리 모토나리",
+     "position": "투수",
+     "role": "선발3",
+     "velocity": 73,
+     "control": 75,
+     "stamina": 74
+    },
+    {
+     "name": "다케나카 한베에",
+     "position": "투수",
+     "role": "선발4",
+     "velocity": 71,
+     "control": 70,
+     "stamina": 69
+    },
+    {
+     "name": "시바타 가쓰이에",
+     "position": "투수",
+     "role": "선발5",
+     "velocity": 71,
+     "control": 67,
+     "stamina": 60
+    },
+    {
+     "name": "시마즈 요시히로",
+     "position": "투수",
+     "role": "구원1",
+     "velocity": 75,
+     "control": 74,
+     "stamina": 85
+    },
+    {
+     "name": "이이 나오마사",
+     "position": "투수",
+     "role": "구원2",
+     "velocity": 74,
+     "control": 76,
+     "stamina": 69
+    },
+    {
+     "name": "가토 기요마사",
+     "position": "투수",
+     "role": "구원3",
+     "velocity": 68,
+     "control": 76,
+     "stamina": 63
+    },
+    {
+     "name": "호조 우지야스",
+     "position": "투수",
+     "role": "구원4",
+     "velocity": 64,
+     "control": 72,
+     "stamina": 62
+    },
+    {
+     "name": "핫토리 한조",
+     "position": "투수",
+     "role": "구원5",
+     "velocity": 59,
+     "control": 73,
+     "stamina": 57
+    },
+    {
+     "name": "사나다 유키무라",
+     "position": "투수",
+     "role": "마무리",
+     "velocity": 75,
+     "control": 82,
+     "stamina": 89
+    },
+    {
+     "name": "마에다 도시이에",
+     "position": "포수",
+     "role": "주전",
+     "contact": 69,
+     "power": 71,
+     "speed": 61,
+     "defense": 63
+    },
+    {
+     "name": "우에스기 겐신",
+     "position": "1루수",
+     "role": "주전",
+     "contact": 88,
+     "power": 84,
+     "speed": 88,
+     "defense": 76
+    },
+    {
+     "name": "구로다 간베에",
+     "position": "2루수",
+     "role": "주전",
+     "contact": 57,
+     "power": 67,
+     "speed": 72,
+     "defense": 72
+    },
+    {
+     "name": "혼다 다다카쓰",
+     "position": "3루수",
+     "role": "주전",
+     "contact": 68,
+     "power": 82,
+     "speed": 77,
+     "defense": 65
+    },
+    {
+     "name": "도요토미 히데요시",
+     "position": "유격수",
+     "role": "주전",
+     "contact": 87,
+     "power": 75,
+     "speed": 79,
+     "defense": 79
+    },
+    {
+     "name": "미야모토 무사시",
+     "position": "좌익수",
+     "role": "주전",
+     "contact": 72,
+     "power": 64,
+     "speed": 76,
+     "defense": 72
+    },
+    {
+     "name": "오다 노부나가",
+     "position": "중견수",
+     "role": "주전",
+     "contact": 96,
+     "power": 94,
+     "speed": 86,
+     "defense": 88
+    },
+    {
+     "name": "다테 마사무네",
+     "position": "우익수",
+     "role": "주전",
+     "contact": 75,
+     "power": 83,
+     "speed": 71,
+     "defense": 75
+    },
+    {
+     "name": "아케치 미쓰히데",
+     "position": "지명타자",
+     "role": "주전",
+     "contact": 73,
+     "power": 77,
+     "speed": 62,
+     "defense": 64
+    },
+    {
+     "name": "이시다 미쓰나리",
+     "position": "포수",
+     "role": "후보",
+     "contact": 69,
+     "power": 59,
+     "speed": 71,
+     "defense": 61
+    },
+    {
+     "name": "초소카베 모토치카",
+     "position": "내야수",
+     "role": "후보",
+     "contact": 66,
+     "power": 59,
+     "speed": 60,
+     "defense": 67
+    },
+    {
+     "name": "사이토 도산",
+     "position": "내야수",
+     "role": "후보",
+     "contact": 61,
+     "power": 57,
+     "speed": 67,
+     "defense": 59
+    },
+    {
+     "name": "이마가와 요시모토",
+     "position": "외야수",
+     "role": "후보",
+     "contact": 60,
+     "power": 63,
+     "speed": 50,
+     "defense": 67
+    },
+    {
+     "name": "모리 란마루",
+     "position": "외야수",
+     "role": "후보",
+     "contact": 59,
+     "power": 53,
+     "speed": 63,
+     "defense": 57
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "city": "대전",
+   "nickname": "원자",
+   "color": "#2f7d8c",
+   "concept": "세계대전과 과학",
+   "players": [
+    {
+     "name": "처칠",
+     "position": "투수",
+     "role": "선발1",
+     "velocity": 98,
+     "control": 84,
+     "stamina": 88
+    },
+    {
+     "name": "튜링",
+     "position": "투수",
+     "role": "선발2",
+     "velocity": 73,
+     "control": 88,
+     "stamina": 82
+    },
+    {
+     "name": "맥아더",
+     "position": "투수",
+     "role": "선발3",
+     "velocity": 71,
+     "control": 82,
+     "stamina": 69
+    },
+    {
+     "name": "리히트호펜",
+     "position": "투수",
+     "role": "선발4",
+     "velocity": 70,
+     "control": 70,
+     "stamina": 70
+    },
+    {
+     "name": "니미츠",
+     "position": "투수",
+     "role": "선발5",
+     "velocity": 68,
+     "control": 71,
+     "stamina": 59
+    },
+    {
+     "name": "몽고메리",
+     "position": "투수",
+     "role": "구원1",
+     "velocity": 77,
+     "control": 78,
+     "stamina": 79
+    },
+    {
+     "name": "주코프",
+     "position": "투수",
+     "role": "구원2",
+     "velocity": 69,
+     "control": 80,
+     "stamina": 70
+    },
+    {
+     "name": "파인먼",
+     "position": "투수",
+     "role": "구원3",
+     "velocity": 69,
+     "control": 65,
+     "stamina": 73
+    },
+    {
+     "name": "포슈",
+     "position": "투수",
+     "role": "구원4",
+     "velocity": 63,
+     "control": 68,
+     "stamina": 67
+    },
+    {
+     "name": "로런스",
+     "position": "투수",
+     "role": "구원5",
+     "velocity": 61,
+     "control": 62,
+     "stamina": 66
+    },
+    {
+     "name": "아이젠하워",
+     "position": "투수",
+     "role": "마무리",
+     "velocity": 84,
+     "control": 76,
+     "stamina": 86
+    },
+    {
+     "name": "테슬라",
+     "position": "포수",
+     "role": "주전",
+     "contact": 70,
+     "power": 74,
+     "speed": 60,
+     "defense": 60
+    },
+    {
+     "name": "패튼",
+     "position": "1루수",
+     "role": "주전",
+     "contact": 83,
+     "power": 79,
+     "speed": 81,
+     "defense": 93
+    },
+    {
+     "name": "페르미",
+     "position": "2루수",
+     "role": "주전",
+     "contact": 75,
+     "power": 59,
+     "speed": 65,
+     "defense": 69
+    },
+    {
+     "name": "드골",
+     "position": "3루수",
+     "role": "주전",
+     "contact": 71,
+     "power": 79,
+     "speed": 72,
+     "defense": 70
+    },
+    {
+     "name": "마리 퀴리",
+     "position": "유격수",
+     "role": "주전",
+     "contact": 82,
+     "power": 82,
+     "speed": 78,
+     "defense": 78
+    },
+    {
+     "name": "폰 노이만",
+     "position": "좌익수",
+     "role": "주전",
+     "contact": 73,
+     "power": 64,
+     "speed": 72,
+     "defense": 75
+    },
+    {
+     "name": "아인슈타인",
+     "position": "중견수",
+     "role": "주전",
+     "contact": 89,
+     "power": 96,
+     "speed": 88,
+     "defense": 91
+    },
+    {
+     "name": "오펜하이머",
+     "position": "우익수",
+     "role": "주전",
+     "contact": 74,
+     "power": 82,
+     "speed": 72,
+     "defense": 76
+    },
+    {
+     "name": "닐스 보어",
+     "position": "지명타자",
+     "role": "주전",
+     "contact": 66,
+     "power": 71,
+     "speed": 71,
+     "defense": 68
+    },
+    {
+     "name": "플랑크",
+     "position": "포수",
+     "role": "후보",
+     "contact": 64,
+     "power": 66,
+     "speed": 64,
+     "defense": 66
+    },
+    {
+     "name": "러더퍼드",
+     "position": "내야수",
+     "role": "후보",
+     "contact": 52,
+     "power": 70,
+     "speed": 68,
+     "defense": 62
+    },
+    {
+     "name": "디랙",
+     "position": "내야수",
+     "role": "후보",
+     "contact": 59,
+     "power": 59,
+     "speed": 67,
+     "defense": 59
+    },
+    {
+     "name": "슈뢰딩거",
+     "position": "외야수",
+     "role": "후보",
+     "contact": 53,
+     "power": 62,
+     "speed": 65,
+     "defense": 60
+    },
+    {
+     "name": "마이트너",
+     "position": "외야수",
+     "role": "후보",
+     "contact": 63,
+     "power": 53,
+     "speed": 58,
+     "defense": 58
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "city": "대구",
+   "nickname": "삼족오",
+   "color": "#b03a2e",
+   "concept": "고구려·백제·신라",
+   "players": [
+    {
+     "name": "김유신",
+     "position": "투수",
+     "role": "선발1",
+     "velocity": 88,
+     "control": 89,
+     "stamina": 93
+    },
+    {
+     "name": "연개소문",
+     "position": "투수",
+     "role": "선발2",
+     "velocity": 86,
+     "control": 78,
+     "stamina": 79
+    },
+    {
+     "name": "주몽",
+     "position": "투수",
+     "role": "선발3",
+     "velocity": 82,
+     "control": 70,
+     "stamina": 70
+    },
+    {
+     "name": "관창",
+     "position": "투수",
+     "role": "선발4",
+     "velocity": 67,
+     "control": 80,
+     "stamina": 63
+    },
+    {
+     "name": "온조",
+     "position": "투수",
+     "role": "선발5",
+     "velocity": 65,
+     "control": 63,
+     "stamina": 70
+    },
+    {
+     "name": "흑치상지",
+     "position": "투수",
+     "role": "구원1",
+     "velocity": 76,
+     "control": 76,
+     "stamina": 82
+    },
+    {
+     "name": "성충",
+     "position": "투수",
+     "role": "구원2",
+     "velocity": 74,
+     "control": 77,
+     "stamina": 68
+    },
+    {
+     "name": "박혁거세",
+     "position": "투수",
+     "role": "구원3",
+     "velocity": 76,
+     "control": 64,
+     "stamina": 67
+    },
+    {
+     "name": "원효",
+     "position": "투수",
+     "role": "구원4",
+     "velocity": 77,
+     "control": 60,
+     "stamina": 61
+    },
+    {
+     "name": "최치원",
+     "position": "투수",
+     "role": "구원5",
+     "velocity": 69,
+     "control": 62,
+     "stamina": 58
+    },
+    {
+     "name": "근초고",
+     "position": "투수",
+     "role": "마무리",
+     "velocity": 89,
+     "control": 79,
+     "stamina": 78
+    },
+    {
+     "name": "이사부",
+     "position": "포수",
+     "role": "주전",
+     "contact": 65,
+     "power": 68,
+     "speed": 57,
+     "defense": 74
+    },
+    {
+     "name": "계백",
+     "position": "1루수",
+     "role": "주전",
+     "contact": 77,
+     "power": 87,
+     "speed": 87,
+     "defense": 85
+    },
+    {
+     "name": "온달",
+     "position": "2루수",
+     "role": "주전",
+     "contact": 63,
+     "power": 72,
+     "speed": 61,
+     "defense": 72
+    },
+    {
+     "name": "양만춘",
+     "position": "3루수",
+     "role": "주전",
+     "contact": 80,
+     "power": 65,
+     "speed": 74,
+     "defense": 73
+    },
+    {
+     "name": "을지문덕",
+     "position": "유격수",
+     "role": "주전",
+     "contact": 84,
+     "power": 78,
+     "speed": 70,
+     "defense": 88
+    },
+    {
+     "name": "김춘추",
+     "position": "좌익수",
+     "role": "주전",
+     "contact": 78,
+     "power": 72,
+     "speed": 66,
+     "defense": 68
+    },
+    {
+     "name": "광개토대왕",
+     "position": "중견수",
+     "role": "주전",
+     "contact": 88,
+     "power": 91,
+     "speed": 99,
+     "defense": 86
+    },
+    {
+     "name": "장보고",
+     "position": "우익수",
+     "role": "주전",
+     "contact": 78,
+     "power": 72,
+     "speed": 78,
+     "defense": 76
+    },
+    {
+     "name": "장수왕",
+     "position": "지명타자",
+     "role": "주전",
+     "contact": 76,
+     "power": 68,
+     "speed": 70,
+     "defense": 62
+    },
+    {
+     "name": "을파소",
+     "position": "포수",
+     "role": "후보",
+     "contact": 61,
+     "power": 70,
+     "speed": 62,
+     "defense": 67
+    },
+    {
+     "name": "흥수",
+     "position": "내야수",
+     "role": "후보",
+     "contact": 67,
+     "power": 69,
+     "speed": 53,
+     "defense": 63
+    },
+    {
+     "name": "무령",
+     "position": "내야수",
+     "role": "후보",
+     "contact": 58,
+     "power": 61,
+     "speed": 65,
+     "defense": 60
+    },
+    {
+     "name": "거칠부",
+     "position": "외야수",
+     "role": "후보",
+     "contact": 55,
+     "power": 57,
+     "speed": 64,
+     "defense": 64
+    },
+    {
+     "name": "성왕",
+     "position": "외야수",
+     "role": "후보",
+     "contact": 48,
+     "power": 62,
+     "speed": 62,
+     "defense": 60
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "city": "부산",
+   "nickname": "해동청",
+   "color": "#d35400",
+   "concept": "고려·발해",
+   "players": [
+    {
+     "name": "강감찬",
+     "position": "투수",
+     "role": "선발1",
+     "velocity": 93,
+     "control": 84,
+     "stamina": 93
+    },
+    {
+     "name": "척준경",
+     "position": "투수",
+     "role": "선발2",
+     "velocity": 75,
+     "control": 89,
+     "stamina": 79
+    },
+    {
+     "name": "대무예",
+     "position": "투수",
+     "role": "선발3",
+     "velocity": 80,
+     "control": 73,
+     "stamina": 69
+    },
+    {
+     "name": "김윤후",
+     "position": "투수",
+     "role": "선발4",
+     "velocity": 63,
+     "control": 69,
+     "stamina": 78
+    },
+    {
+     "name": "복지겸",
+     "position": "투수",
+     "role": "선발5",
+     "velocity": 60,
+     "control": 66,
+     "stamina": 72
+    },
+    {
+     "name": "유금필",
+     "position": "투수",
+     "role": "구원1",
+     "velocity": 88,
+     "control": 74,
+     "stamina": 72
+    },
+    {
+     "name": "대흠무",
+     "position": "투수",
+     "role": "구원2",
+     "velocity": 65,
+     "control": 71,
+     "stamina": 83
+    },
+    {
+     "name": "배현경",
+     "position": "투수",
+     "role": "구원3",
+     "velocity": 72,
+     "control": 70,
+     "stamina": 65
+    },
+    {
+     "name": "정지",
+     "position": "투수",
+     "role": "구원4",
+     "velocity": 64,
+     "control": 67,
+     "stamina": 67
+    },
+    {
+     "name": "김부식",
+     "position": "투수",
+     "role": "구원5",
+     "velocity": 62,
+     "control": 62,
+     "stamina": 65
+    },
+    {
+     "name": "장문휴",
+     "position": "투수",
+     "role": "마무리",
+     "velocity": 79,
+     "control": 77,
+     "stamina": 90
+    },
+    {
+     "name": "정몽주",
+     "position": "포수",
+     "role": "주전",
+     "contact": 76,
+     "power": 62,
+     "speed": 65,
+     "defense": 61
+    },
+    {
+     "name": "대조영",
+     "position": "1루수",
+     "role": "주전",
+     "contact": 90,
+     "power": 82,
+     "speed": 86,
+     "defense": 78
+    },
+    {
+     "name": "최무선",
+     "position": "2루수",
+     "role": "주전",
+     "contact": 65,
+     "power": 68,
+     "speed": 66,
+     "defense": 69
+    },
+    {
+     "name": "윤관",
+     "position": "3루수",
+     "role": "주전",
+     "contact": 67,
+     "power": 68,
+     "speed": 76,
+     "defense": 81
+    },
+    {
+     "name": "최영",
+     "position": "유격수",
+     "role": "주전",
+     "contact": 69,
+     "power": 87,
+     "speed": 88,
+     "defense": 76
+    },
+    {
+     "name": "신숭겸",
+     "position": "좌익수",
+     "role": "주전",
+     "contact": 67,
+     "power": 65,
+     "speed": 81,
+     "defense": 71
+    },
+    {
+     "name": "왕건",
+     "position": "중견수",
+     "role": "주전",
+     "contact": 92,
+     "power": 85,
+     "speed": 91,
+     "defense": 96
+    },
+    {
+     "name": "서희",
+     "position": "우익수",
+     "role": "주전",
+     "contact": 74,
+     "power": 75,
+     "speed": 75,
+     "defense": 80
+    },
+    {
+     "name": "양규",
+     "position": "지명타자",
+     "role": "주전",
+     "contact": 64,
+     "power": 67,
+     "speed": 66,
+     "defense": 79
+    },
+    {
+     "name": "대인수",
+     "position": "포수",
+     "role": "후보",
+     "contact": 70,
+     "power": 71,
+     "speed": 62,
+     "defense": 57
+    },
+    {
+     "name": "걸사비우",
+     "position": "내야수",
+     "role": "후보",
+     "contact": 64,
+     "power": 60,
+     "speed": 61,
+     "defense": 67
+    },
+    {
+     "name": "대야발",
+     "position": "내야수",
+     "role": "후보",
+     "contact": 63,
+     "power": 53,
+     "speed": 68,
+     "defense": 60
+    },
+    {
+     "name": "이규보",
+     "position": "외야수",
+     "role": "후보",
+     "contact": 55,
+     "power": 66,
+     "speed": 64,
+     "defense": 55
+    },
+    {
+     "name": "문익점",
+     "position": "외야수",
+     "role": "후보",
+     "contact": 52,
+     "power": 68,
+     "speed": 51,
+     "defense": 61
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "city": "광주",
+   "nickname": "거북선",
+   "color": "#1f7a4d",
+   "concept": "조선시대",
+   "players": [
+    {
+     "name": "이성계",
+     "position": "투수",
+     "role": "선발1",
+     "velocity": 90,
+     "control": 93,
+     "stamina": 87
+    },
+    {
+     "name": "정도전",
+     "position": "투수",
+     "role": "선발2",
+     "velocity": 86,
+     "control": 77,
+     "stamina": 80
+    },
+    {
+     "name": "신립",
+     "position": "투수",
+     "role": "선발3",
+     "velocity": 69,
+     "control": 70,
+     "stamina": 83
+    },
+    {
+     "name": "정약용",
+     "position": "투수",
+     "role": "선발4",
+     "velocity": 66,
+     "control": 77,
+     "stamina": 67
+    },
+    {
+     "name": "유성룡",
+     "position": "투수",
+     "role": "선발5",
+     "velocity": 68,
+     "control": 71,
+     "stamina": 59
+    },
+    {
+     "name": "남이",
+     "position": "투수",
+     "role": "구원1",
+     "velocity": 77,
+     "control": 84,
+     "stamina": 73
+    },
+    {
+     "name": "이이",
+     "position": "투수",
+     "role": "구원2",
+     "velocity": 69,
+     "control": 75,
+     "stamina": 75
+    },
+    {
+     "name": "이항복",
+     "position": "투수",
+     "role": "구원3",
+     "velocity": 70,
+     "control": 73,
+     "stamina": 64
+    },
+    {
+     "name": "황희",
+     "position": "투수",
+     "role": "구원4",
+     "velocity": 64,
+     "control": 64,
+     "stamina": 70
+    },
+    {
+     "name": "최윤덕",
+     "position": "투수",
+     "role": "구원5",
+     "velocity": 72,
+     "control": 56,
+     "stamina": 61
+    },
+    {
+     "name": "김시민",
+     "position": "투수",
+     "role": "마무리",
+     "velocity": 80,
+     "control": 82,
+     "stamina": 84
+    },
+    {
+     "name": "허준",
+     "position": "포수",
+     "role": "주전",
+     "contact": 63,
+     "power": 70,
+     "speed": 65,
+     "defense": 66
+    },
+    {
+     "name": "세종대왕",
+     "position": "1루수",
+     "role": "주전",
+     "contact": 76,
+     "power": 87,
+     "speed": 89,
+     "defense": 84
+    },
+    {
+     "name": "이황",
+     "position": "2루수",
+     "role": "주전",
+     "contact": 64,
+     "power": 70,
+     "speed": 60,
+     "defense": 74
+    },
+    {
+     "name": "장영실",
+     "position": "3루수",
+     "role": "주전",
+     "contact": 68,
+     "power": 80,
+     "speed": 76,
+     "defense": 68
+    },
+    {
+     "name": "권율",
+     "position": "유격수",
+     "role": "주전",
+     "contact": 77,
+     "power": 81,
+     "speed": 80,
+     "defense": 82
+    },
+    {
+     "name": "김종서",
+     "position": "좌익수",
+     "role": "주전",
+     "contact": 64,
+     "power": 74,
+     "speed": 74,
+     "defense": 72
+    },
+    {
+     "name": "이순신",
+     "position": "중견수",
+     "role": "주전",
+     "contact": 94,
+     "power": 99,
+     "speed": 88,
+     "defense": 83
+    },
+    {
+     "name": "곽재우",
+     "position": "우익수",
+     "role": "주전",
+     "contact": 72,
+     "power": 78,
+     "speed": 80,
+     "defense": 74
+    },
+    {
+     "name": "임경업",
+     "position": "지명타자",
+     "role": "주전",
+     "contact": 69,
+     "power": 62,
+     "speed": 72,
+     "defense": 73
+    },
+    {
+     "name": "이덕형",
+     "position": "포수",
+     "role": "후보",
+     "contact": 64,
+     "power": 72,
+     "speed": 66,
+     "defense": 58
+    },
+    {
+     "name": "맹사성",
+     "position": "내야수",
+     "role": "후보",
+     "contact": 62,
+     "power": 64,
+     "speed": 62,
+     "defense": 64
+    },
+    {
+     "name": "이종무",
+     "position": "내야수",
+     "role": "후보",
+     "contact": 61,
+     "power": 66,
+     "speed": 62,
+     "defense": 55
+    },
+    {
+     "name": "정충신",
+     "position": "외야수",
+     "role": "후보",
+     "contact": 56,
+     "power": 69,
+     "speed": 56,
+     "defense": 59
+    },
+    {
+     "name": "김홍도",
+     "position": "외야수",
+     "role": "후보",
+     "contact": 60,
+     "power": 58,
+     "speed": 54,
+     "defense": 60
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "city": "목포",
+   "nickname": "패왕",
+   "color": "#6b3fa0",
+   "concept": "초한지",
+   "players": [
+    {
+     "name": "한신",
+     "position": "투수",
+     "role": "선발1",
+     "velocity": 84,
+     "control": 93,
+     "stamina": 93
+    },
+    {
+     "name": "영포",
+     "position": "투수",
+     "role": "선발2",
+     "velocity": 80,
+     "control": 85,
+     "stamina": 78
+    },
+    {
+     "name": "소하",
+     "position": "투수",
+     "role": "선발3",
+     "velocity": 68,
+     "control": 75,
+     "stamina": 79
+    },
+    {
+     "name": "조참",
+     "position": "투수",
+     "role": "선발4",
+     "velocity": 70,
+     "control": 65,
+     "stamina": 75
+    },
+    {
+     "name": "진평",
+     "position": "투수",
+     "role": "선발5",
+     "velocity": 67,
+     "control": 70,
+     "stamina": 61
+    },
+    {
+     "name": "종리말",
+     "position": "투수",
+     "role": "구원1",
+     "velocity": 73,
+     "control": 82,
+     "stamina": 79
+    },
+    {
+     "name": "관영",
+     "position": "투수",
+     "role": "구원2",
+     "velocity": 76,
+     "control": 67,
+     "stamina": 76
+    },
+    {
+     "name": "장한",
+     "position": "투수",
+     "role": "구원3",
+     "velocity": 67,
+     "control": 76,
+     "stamina": 64
+    },
+    {
+     "name": "항량",
+     "position": "투수",
+     "role": "구원4",
+     "velocity": 62,
+     "control": 60,
+     "stamina": 76
+    },
+    {
+     "name": "항백",
+     "position": "투수",
+     "role": "구원5",
+     "velocity": 66,
+     "control": 65,
+     "stamina": 58
+    },
+    {
+     "name": "번쾌",
+     "position": "투수",
+     "role": "마무리",
+     "velocity": 79,
+     "control": 83,
+     "stamina": 84
+    },
+    {
+     "name": "하후영",
+     "position": "포수",
+     "role": "주전",
+     "contact": 70,
+     "power": 68,
+     "speed": 62,
+     "defense": 64
+    },
+    {
+     "name": "유방",
+     "position": "1루수",
+     "role": "주전",
+     "contact": 78,
+     "power": 88,
+     "speed": 76,
+     "defense": 94
+    },
+    {
+     "name": "주발",
+     "position": "2루수",
+     "role": "주전",
+     "contact": 61,
+     "power": 63,
+     "speed": 69,
+     "defense": 75
+    },
+    {
+     "name": "범증",
+     "position": "3루수",
+     "role": "주전",
+     "contact": 73,
+     "power": 75,
+     "speed": 76,
+     "defense": 68
+    },
+    {
+     "name": "장량",
+     "position": "유격수",
+     "role": "주전",
+     "contact": 76,
+     "power": 76,
+     "speed": 86,
+     "defense": 82
+    },
+    {
+     "name": "용저",
+     "position": "좌익수",
+     "role": "주전",
+     "contact": 70,
+     "power": 67,
+     "speed": 66,
+     "defense": 81
+    },
+    {
+     "name": "항우",
+     "position": "중견수",
+     "role": "주전",
+     "contact": 91,
+     "power": 87,
+     "speed": 94,
+     "defense": 92
+    },
+    {
+     "name": "팽월",
+     "position": "우익수",
+     "role": "주전",
+     "contact": 80,
+     "power": 66,
+     "speed": 81,
+     "defense": 77
+    },
+    {
+     "name": "계포",
+     "position": "지명타자",
+     "role": "주전",
+     "contact": 70,
+     "power": 63,
+     "speed": 72,
+     "defense": 71
+    },
+    {
+     "name": "왕릉",
+     "position": "포수",
+     "role": "후보",
+     "contact": 74,
+     "power": 61,
+     "speed": 62,
+     "defense": 63
+    },
+    {
+     "name": "우희",
+     "position": "내야수",
+     "role": "후보",
+     "contact": 62,
+     "power": 64,
+     "speed": 61,
+     "defense": 65
+    },
+    {
+     "name": "괴통",
+     "position": "내야수",
+     "role": "후보",
+     "contact": 66,
+     "power": 56,
+     "speed": 60,
+     "defense": 62
+    },
+    {
+     "name": "역이기",
+     "position": "외야수",
+     "role": "후보",
+     "contact": 59,
+     "power": 58,
+     "speed": 68,
+     "defense": 55
+    },
+    {
+     "name": "주란",
+     "position": "외야수",
+     "role": "후보",
+     "contact": 48,
+     "power": 60,
+     "speed": 62,
+     "defense": 62
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "city": "청주",
+   "nickname": "늑대",
+   "color": "#5d6d3a",
+   "concept": "몽골 제국",
+   "players": [
+    {
+     "name": "자무카",
+     "position": "투수",
+     "role": "선발1",
+     "velocity": 91,
+     "control": 91,
+     "stamina": 88
+    },
+    {
+     "name": "젤메",
+     "position": "투수",
+     "role": "선발2",
+     "velocity": 81,
+     "control": 78,
+     "stamina": 84
+    },
+    {
+     "name": "보오르추",
+     "position": "투수",
+     "role": "선발3",
+     "velocity": 75,
+     "control": 72,
+     "stamina": 75
+    },
+    {
+     "name": "몽케",
+     "position": "투수",
+     "role": "선발4",
+     "velocity": 67,
+     "control": 70,
+     "stamina": 73
+    },
+    {
+     "name": "벨구테이",
+     "position": "투수",
+     "role": "선발5",
+     "velocity": 64,
+     "control": 66,
+     "stamina": 68
+    },
+    {
+     "name": "툴루이",
+     "position": "투수",
+     "role": "구원1",
+     "velocity": 74,
+     "control": 76,
+     "stamina": 84
+    },
+    {
+     "name": "차가타이",
+     "position": "투수",
+     "role": "구원2",
+     "velocity": 74,
+     "control": 71,
+     "stamina": 74
+    },
+    {
+     "name": "귀위크",
+     "position": "투수",
+     "role": "구원3",
+     "velocity": 63,
+     "control": 73,
+     "stamina": 71
+    },
+    {
+     "name": "보로쿨",
+     "position": "투수",
+     "role": "구원4",
+     "velocity": 67,
+     "control": 72,
+     "stamina": 59
+    },
+    {
+     "name": "바얀",
+     "position": "투수",
+     "role": "구원5",
+     "velocity": 58,
+     "control": 62,
+     "stamina": 69
+    },
+    {
+     "name": "무칼리",
+     "position": "투수",
+     "role": "마무리",
+     "velocity": 84,
+     "control": 85,
+     "stamina": 77
+    },
+    {
+     "name": "카사르",
+     "position": "포수",
+     "role": "주전",
+     "contact": 71,
+     "power": 73,
+     "speed": 60,
+     "defense": 60
+    },
+    {
+     "name": "수부타이",
+     "position": "1루수",
+     "role": "주전",
+     "contact": 89,
+     "power": 77,
+     "speed": 83,
+     "defense": 87
+    },
+    {
+     "name": "훌라구",
+     "position": "2루수",
+     "role": "주전",
+     "contact": 74,
+     "power": 61,
+     "speed": 75,
+     "defense": 58
+    },
+    {
+     "name": "바투",
+     "position": "3루수",
+     "role": "주전",
+     "contact": 77,
+     "power": 66,
+     "speed": 75,
+     "defense": 74
+    },
+    {
+     "name": "제베",
+     "position": "유격수",
+     "role": "주전",
+     "contact": 80,
+     "power": 84,
+     "speed": 80,
+     "defense": 76
+    },
+    {
+     "name": "오고타이",
+     "position": "좌익수",
+     "role": "주전",
+     "contact": 69,
+     "power": 76,
+     "speed": 76,
+     "defense": 63
+    },
+    {
+     "name": "칭기스칸",
+     "position": "중견수",
+     "role": "주전",
+     "contact": 92,
+     "power": 85,
+     "speed": 97,
+     "defense": 90
+    },
+    {
+     "name": "쿠빌라이",
+     "position": "우익수",
+     "role": "주전",
+     "contact": 73,
+     "power": 84,
+     "speed": 81,
+     "defense": 66
+    },
+    {
+     "name": "주치",
+     "position": "지명타자",
+     "role": "주전",
+     "contact": 77,
+     "power": 67,
+     "speed": 69,
+     "defense": 63
+    },
+    {
+     "name": "칠라운",
+     "position": "포수",
+     "role": "후보",
+     "contact": 69,
+     "power": 61,
+     "speed": 68,
+     "defense": 62
+    },
+    {
+     "name": "토오릴",
+     "position": "내야수",
+     "role": "후보",
+     "contact": 65,
+     "power": 65,
+     "speed": 64,
+     "defense": 58
+    },
+    {
+     "name": "야율초재",
+     "position": "내야수",
+     "role": "후보",
+     "contact": 55,
+     "power": 62,
+     "speed": 69,
+     "defense": 58
+    },
+    {
+     "name": "보르테",
+     "position": "외야수",
+     "role": "후보",
+     "contact": 60,
+     "power": 54,
+     "speed": 59,
+     "defense": 67
+    },
+    {
+     "name": "쿠툴룬",
+     "position": "외야수",
+     "role": "후보",
+     "contact": 56,
+     "power": 59,
+     "speed": 62,
+     "defense": 55
+    }
+   ]
+  }
+ ]
+}
