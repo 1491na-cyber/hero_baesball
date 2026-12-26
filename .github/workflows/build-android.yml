@@ -24,11 +24,9 @@ jobs:
 
       - name: Setup Android SDK
         uses: android-actions/setup-android@v3
-
-      - name: Install Android SDK packages
-        run: |
-          yes | sdkmanager --licenses > /dev/null
-          sdkmanager "platform-tools" "platforms;android-34" "build-tools;34.0.0"
+        with:
+          cmdline-version: "12266719"
+          packages: "platform-tools platforms;android-34 build-tools;34.0.0"
 
       - name: Download Godot & Export Templates
         run: |
