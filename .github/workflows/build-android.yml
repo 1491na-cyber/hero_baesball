@@ -28,9 +28,9 @@ jobs:
           cmdline-version: "12266719"
           packages: "platform-tools platforms;android-34 build-tools;34.0.0"
 
-      - name: Download Godot & Export Templates
+      - name:       - name: Download Godot & Export Templates
         run: |
-          mkdir -p /tmp/godot ~/.local/share/godot/export_templates
+          mkdir -p /tmp/godot /tmp/tpl "/home/runner/.local/share/godot/export_templates/4.8.stable"
           curl -fSL "https://github.com/godotengine/godot/releases/download/${GODOT_VERSION}/Godot_v${GODOT_VERSION}_linux.x86_64.zip" -o /tmp/godot.zip
           unzip -q /tmp/godot.zip -d /tmp/godot
           mv /tmp/godot/Godot_v${GODOT_VERSION}_linux.x86_64 /usr/local/bin/godot
@@ -38,7 +38,12 @@ jobs:
 
           curl -fSL "https://github.com/godotengine/godot/releases/download/${GODOT_VERSION}/Godot_v${GODOT_VERSION}_export_templates.tpz" -o /tmp/templates.tpz
           unzip -q /tmp/templates.tpz -d /tmp/tpl
-          mv /tmp/tpl/templates/* ~/.local/share/godot/export_templates/
+          if [ -d /tmp/tpl/templates ]; then
+            mv /tmp/tpl/templates/* "/home/runner/.local/share/godot/export_templates/4.8.stable/"
+          else
+            mv /tmp/tpl/* "/home/runner/.local/share/godot/export_templates/4.8.stable/"
+          fi
+          ls -la "/home/runner/.local/share/godot/export_templates/4.8.stable/"
 
       - name: Generate temporary debug keystore
         run: |
